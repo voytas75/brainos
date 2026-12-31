@@ -525,7 +525,7 @@ Examples:
 ## Compatibility notes
 
 Target baseline:
-- Python 3.10+
+- Python 3.11+
 - SQLite 3.38+
 
 Assumptions:

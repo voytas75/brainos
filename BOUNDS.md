@@ -8,7 +8,7 @@
 - New features, later work, and anti-scope require an explicit scope change.
 
 ## Technical constraints
-- Runtime: Python `>=3.10`; dependencies and commands use `uv`; persistence remains SQLite local-first.
+- Runtime: Python `>=3.11`; dependencies and commands use `uv`; persistence remains SQLite local-first.
 - New dependencies, public API changes, and schema changes require approval unless a minimal integrity fix is explicitly accepted.
 - Provider-backed tests are case-by-case; secrets and runtime data stay outside tracked files and reports.
 
